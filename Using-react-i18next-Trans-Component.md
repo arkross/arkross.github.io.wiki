@@ -101,7 +101,7 @@ Now you might (or might not) notice that top level `<5>` also has children with 
 
 ## Experimental
 
-Now that we grasp the basic concept, we can use the template in a slightly complex way. Assuming we ignore the `title` attribute in `<strong>` tag and the value of `count`:
+Now that we grasp the basic concept, we can use the template in a slightly complex way. Assuming we ignore the `title` attribute in `<strong>` tag and the value of `count`, we focus only on the content of the `<strong>` tag.
 
 ### Example 1
 
