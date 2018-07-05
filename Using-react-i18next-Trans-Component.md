@@ -53,7 +53,7 @@ The result won't change. You can even change them to spaces, as long as the node
 
 ## Then it's a waste of index!
 
-No. It's there for readibility. But I agree it can be confusing when writing the translation if the index is not sequential. If you want it to **not** waste unused index, you can rewrite both template and translation **without changing the result**:
+No. It's there for readibility. But I agree it can be confusing when writing the translation if the index is not sequential. If you really want it to **not** waste indexes, you can rewrite both template and translation **without changing the result**:
 
 JSX template:
 
@@ -97,7 +97,7 @@ Let's see what happens within top level index `<1>`:
 
 Together with the top level index, this becomes `<1><0>{{name}}</0></1>` in the translation.
 
-Now you might (or might not) notice that top level `<5>` also has children with length of 1, but is not used in the translation. Strangely, you can freely change the text within that node in JSX template **but you cannot completely delete it**. That node still needs a child to render properly. Otherwise, only an empty tag will be rendered: `<Link to="/msgs"></Link>`, which is probably not what you want.
+Now you might (or might not) notice that top level `<5>` also has children with length of 1, but is not used in the translation. Strangely, you can freely change the text within that node in JSX template **but you cannot completely delete it**. That node still needs a child to render properly. Otherwise, only an empty tag will be rendered: `<Link to="/msgs"></Link>`, which is probably not what you want. Top level indexes do not have this problem, though.
 
 ## Experimental
 
