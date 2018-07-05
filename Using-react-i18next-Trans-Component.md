@@ -97,7 +97,7 @@ Let's see what happens within top level index `<1>`:
 
 Together with the top level index, this becomes `<1><0>{{name}}</0></1>` in the translation.
 
-Now you might (or might not) notice that top level `<5>` also has children with length of 1, but is not used in the translation. Strangely, you can freely change the text within that node in JSX template **but you cannot completely delete it**. That node still needs a child to render properly. Otherwise, only an empty tag will be rendered: `<Link to="/msgs"></Link>`, which is probably not what you want. Top level indexes do not have this problem, though.
+Now you might (or might not) notice that top level `<5>` also has children with length of 1, but is not used in the translation. Strangely, you can freely change the text within that node in JSX template **but you cannot completely delete it**. That node still needs a child to render properly. Otherwise, only an empty tag will be rendered: `<Link to="/msgs"></Link>`, which is probably not what you want. Top level nodes do not have this problem, though.
 
 ## Experimental
 
